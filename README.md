@@ -1,5 +1,6 @@
 
-# LLM-Security# LLM Threat Landscape: A Hands-On Walkthrough of Data, Model, System, and User-Based Attacks
+# LLM-Security
+# LLM Threat Landscape: A Hands-On Walkthrough of Data, Model, System, and User-Based Attacks
 
 > **Purpose:** Document four categories of LLM-specific threats, demonstrated in guided simulations, and translate each into defender actions. LLMs are both a new attack surface and a force multiplier against an old one (people), so traditional security assumptions do not carry over cleanly.
 
